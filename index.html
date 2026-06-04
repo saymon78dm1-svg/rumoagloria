@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Card Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Card Battle Football 🃏</h1>
+            <p>Vitórias: <span id="txt-vitorias">0</span> | Recorde Salvo: <span id="txt-recorde">0</span></p>
+        </header>
+
+        <section class="arena">
+            <div class="card-slot">
+                <h2>Sua Carta</h2>
+                <div id="minha-carta" class="card basic">
+                    <div class="rarity-tag">BASIC</div>
+                    <div class="player-name">Clique em Sortear</div>
+                    <div class="overall">--</div>
+                    <div class="stats">Ataque: -- | Defesa: --</div>
+                </div>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="card-slot">
+                <h2>Adversário</h2>
+                <div id="carta-adversario" class="card basic">
+                    <div class="rarity-tag">BASIC</div>
+                    <div class="player-name">Aguardando...</div>
+                    <div class="overall">--</div>
+                    <div class="stats">Ataque: -- | Defesa: --</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="actions">
+            <button onclick="sortearCartas()" id="btn-sortear">Sortear Próxima Rodada 🎲</button>
+            <button onclick="batalhar()" id="btn-batalhar" disabled>Batalhar! ⚔️</button>
+            <button onclick="salvarRecorde()" class="btn-save">Salvar Recorde no AppScript ☁️</button>
+        </section>
+
+        <section class="log-panel">
+            <h3>Painel do Juiz</h3>
+            <ul id="log-list">
+                <li>Sorteie as cartas para começar o confronto!</li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
